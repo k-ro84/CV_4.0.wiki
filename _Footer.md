@@ -1,0 +1,1 @@
+https://es.wikipedia.org/wiki/Front_end_y_back_end#:~:text=3%20V%C3%A9ase%20tambi%C3%A9n-,Inform%C3%A1tica,diferentes%20partes%20del%20sistema%20separadas.
